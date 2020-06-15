@@ -9,3 +9,5 @@ C++:
 To Do: 
 1. Intro to smart pointers and move semantics: https://www.learncpp.com/cpp-tutorial/15-1-intro-to-smart-pointers-move-semantics/
 2. Move constructors and move assignments: https://www.learncpp.com/cpp-tutorial/15-3-move-constructors-and-move-assignment/
+
+Tip and Tricks for C++ development: http://www.bordoon.com/cplusplus/book_wrapper.html
